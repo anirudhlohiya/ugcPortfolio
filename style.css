@@ -11,3 +11,6 @@
 @media(max-width:1000px){.ugc-hero{grid-template-columns:1fr 1fr;gap:28px}.video-feature{grid-template-columns:1fr;text-align:left}.video-shell{max-width:215px}.video-detail h3{font-size:23px}.ugc-proof-grid{gap:14px}}
 @media(max-width:640px){.ugc-hero{grid-template-columns:1fr}.ugc-hero h1{font-size:clamp(45px,12vw,66px)}.video-feature{grid-template-columns:minmax(130px,1fr) minmax(0,1fr);padding:14px;gap:14px}.video-detail p{font-size:13px}.video-detail h3{font-size:22px}.ugc-proof-grid{grid-template-columns:1fr}.proof-art{height:165px}.proof-typography{font-size:40px}.ugc .nav nav,.nav nav{flex-wrap:wrap;justify-content:flex-end}}
 @media(max-width:380px){.video-feature{grid-template-columns:1fr}.video-shell{max-width:220px}.nav nav{justify-content:space-between;gap:7px}.ugc .nav nav{justify-content:space-between}.video-detail{padding:0 4px}}
+
+/* Additional verified playable portfolio work */
+.secondary-heading{margin:0 0 14px}.secondary-heading h3{font-size:27px;margin-top:6px}.secondary-video{max-width:760px;grid-template-columns:minmax(140px,250px) minmax(0,1fr);margin:0 0 28px;padding:24px;gap:28px}.secondary-video .video-shell{max-width:220px}@media(max-width:640px){.secondary-video{padding:14px;gap:14px;grid-template-columns:minmax(120px,1fr) minmax(0,1fr)}}@media(max-width:380px){.secondary-video{grid-template-columns:1fr}}
